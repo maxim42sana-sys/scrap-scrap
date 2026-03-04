@@ -1,0 +1,17 @@
+[workspace]
+authors = ["max <maxim42sana@gmail.com>"]
+channels = ["conda-forge"]
+name = "scrap"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.14.3,<3.15"
+sdl2 = ">=2.32.56,<3"
+
+[pypi-dependencies]
+requests = ">=2.32.5, <3"
+pygame-ce = ">=2.5.7, <3"
+bs4 = ">=0.0.2, <0.0.3"
